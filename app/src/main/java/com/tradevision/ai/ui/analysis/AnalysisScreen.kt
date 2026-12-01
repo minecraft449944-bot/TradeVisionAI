@@ -1,4 +1,5 @@
 package com.tradevision.ai.ui.analysis
+import androidx.compose.ui.unit.sp
 
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode

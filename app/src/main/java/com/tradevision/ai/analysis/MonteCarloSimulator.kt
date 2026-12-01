@@ -63,7 +63,7 @@ class MonteCarloSimulator {
             var exit = 0 // -1 = stop, 1..3 = target, 0 = horizon expired
 
             for (bar in 1..horizon) {
-                movePct += driftPerBar + rng.nextGaussian() * volatility
+                movePct += driftPerBar + (kotlin.math.sqrt(-2.0 * kotlin.math.ln(rng.nextDouble().coerceAtLeast(1e-12))) * kotlin.math.cos(2.0 * kotlin.math.PI * rng.nextDouble())) * volatility
 
                 if (movePct <= -riskPct) {
                     exit = -1
