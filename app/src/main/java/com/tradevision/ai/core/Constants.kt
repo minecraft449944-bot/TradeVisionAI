@@ -2,15 +2,15 @@ package com.tradevision.ai.core
 
 object ApiConfig {
     const val BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/"
-    const val DEFAULT_MODEL = "gemini-2.0-flash"
+    const val DEFAULT_MODEL = "gemini-3.8-flash"
 
     /** Number of random price paths simulated locally for every analysis. */
     const val SIMULATION_PATHS = 10_000
 
     val SUGGESTED_MODELS = listOf(
-        "gemini-2.0-flash",
+        "gemini-3.8-flash",
         "gemini-1.5-pro",
-        "gemini-2.0-flash-lite"
+        "gemini-3.8-flash-lite"
     )
 }
 
