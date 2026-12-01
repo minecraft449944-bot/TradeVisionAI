@@ -215,23 +215,23 @@ fun ResultScreen(
                             if (analysis.hasActionableLevels) {
                                 CopyableLevelRow("ENTRY ZONE", record.entry, TVColors.Accent, onCopy = {
                                     copyLevel(context, "Entry zone", record.entry)
-                                }
+                                })
                                 Spacer(Modifier.height(10.dp))
                                 CopyableLevelRow("STOP LOSS", record.stopLoss, TVColors.Red, onCopy = {
                                     copyLevel(context, "Stop loss", record.stopLoss)
-                                }
+                                })
                                 Spacer(Modifier.height(10.dp))
                                 CopyableLevelRow("TP1 • CONSERVATIVE", record.tp1, TVColors.Green, onCopy = {
                                     copyLevel(context, "Take profit 1", record.tp1)
-                                }
+                                })
                                 Spacer(Modifier.height(10.dp))
                                 CopyableLevelRow("TP2 • MODERATE", record.tp2, TVColors.Green, onCopy = {
                                     copyLevel(context, "Take profit 2", record.tp2)
-                                }
+                                })
                                 Spacer(Modifier.height(10.dp))
                                 CopyableLevelRow("TP3 • EXTENDED", record.tp3, TVColors.Green, onCopy = {
                                     copyLevel(context, "Take profit 3", record.tp3)
-                                }
+                                })
                                 Spacer(Modifier.height(14.dp))
                                 Row {
                                     Tag("R:R ${record.rr}", color = TVColors.Accent)
