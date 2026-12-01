@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TradeVision AI</string>
+    <string name="share_target_label">Analyze with TradeVision AI</string>
+    <string name="disclaimer">Probabilistic analysis for educational and informational purposes only. Not financial advice. Always manage your own risk.</string>
+</resources>
